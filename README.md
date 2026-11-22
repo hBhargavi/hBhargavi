@@ -1,49 +1,88 @@
 <!-- Profile Header -->
-<h1 align="center">🌟 Hi, I'm <b>Bhargavi</b> 👋</h1>
-<h3 align="center">💻 Software Developer | Backend | Final Year CSE Student</h3>
+<h1 align="center">Hi, I'm Bhargavi 👋</h1>
 
-<p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=22&duration=4000&pause=1200&color=6BB9F0&center=true&vCenter=true&width=600&lines=Java+Full+Stack+Developer;Backend+%7C+Spring+Boot+Lover;%26+Tech+Enthusiast" alt="Typing Animation" /> </p>
+<h3 align="center">Java Developer | Spring Boot | Backend Development</h3>
 
----
-
-## 🎯 About Me  
-
-✨ Curious mind, passionate about solving real-world problems  
-🎓 Final-year **B.Tech CSE** Student  
-🚀 Working on **Spring Boot **  
-
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=22&duration=4000&pause=1200&color=6BB9F0&center=true&vCenter=true&width=600&lines=Java+Developer;Spring+Boot+%7C+Backend+Development;Building+Real-World+Applications" alt="Typing Animation" />
+</p>
 
 ---
 
-## 🛠 Tech Stack  
+## 👩‍💻 About Me
 
-### **💻 Programming Languages**
-| ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) |
-### **🔥 Backend Frameworks**
-| ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) | 
-### **🗄 Databases & Tools**
-| ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) | ![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white) 
+- 🎓 B.Tech Graduate in Computer Science and Engineering.
+- 💼 Software Trainee at VBRS IT Solutions Pvt. Ltd.
+- ☕ Interested in Java and Backend Development.
+- 🚀 Learning Spring Boot, REST APIs, and Microservices.
+- 💡 Passionate about problem-solving and building practical applications.
+- 🧩 Practicing Data Structures and Algorithms.
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- Java
+
+**Java Fundamentals**
+- Core Java, OOP, Collections Framework, Exception Handling
+
+**Backend Development**
+- Spring Boot, Hibernate, JPA, REST APIs
+
+**Databases**
+- MySQL, SQL, PostgreSQL (Basics)
+
+**Tools**
+- Git, GitHub, Postman, Docker (Basics)
+
+**Core Concepts**
+- Data Structures and Algorithms
+- DBMS
+- Microservices Architecture
+
 ---
 
 ## 🚀 Featured Projects
 
-| 📂 Project Name | 🛠 Tech Stack | 📄 Summary |
-|----------------|--------------|-----------|
-| **University ERP System** | Java, Spring Boot, MySQL | Role-based student/course/payment management |
+### University ERP System
+**Technologies:** Java, Spring Boot, Hibernate, JPA, MySQL
 
+- Developed a role-based ERP application for Admin, Faculty, and Students.
+- Implemented backend business logic using Java and Spring Boot.
+- Developed REST APIs for application operations.
+- Integrated MySQL using Hibernate and JPA.
+- Implemented CRUD operations and role-based access control.
 
+🔗 [View Project on GitHub](https://github.com/hBhargavi)
 
+---
+
+## 📊 Coding Profiles
+
+- 💻 [LeetCode](https://leetcode.com/u/Bhargavi2004/)
+- 🐙 [GitHub](https://github.com/hBhargavi)
+- 💼 [LinkedIn](https://www.linkedin.com/in/duddukuri-bhargavi-a887b6285/)
 
 ---
 
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="mailto:2200031178cseh@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/duddukuri-bhargavi-a887b6285/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://leetcode.com/u/Bhargavi2004/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"></a>
+  <a href="mailto:dbhargavibhargavi10@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+  <a href="https://www.linkedin.com/in/duddukuri-bhargavi-a887b6285/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+  <a href="https://leetcode.com/u/Bhargavi2004/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black">
+  </a>
 </p>
 
 ---
 
-<p align="center">⭐ If you like my work, consider giving a star — it motivates me to build more!</p>
+<p align="center">
+  ⭐ Always learning, improving, and building!
+</p>
