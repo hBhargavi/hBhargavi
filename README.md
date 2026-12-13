@@ -1,7 +1,6 @@
 <!-- Profile Header -->
 <h1 align="center">Hi, I'm Bhargavi 👋</h1>
 
-<h3 align="center">Java Developer | Spring Boot | Backend Development</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=22&duration=4000&pause=1200&color=6BB9F0&center=true&vCenter=true&width=600&lines=Java+Developer;Spring+Boot+%7C+Backend+Development;Building+Real-World+Applications" alt="Typing Animation" />
@@ -12,8 +11,7 @@
 ## 👩‍💻 About Me
 
 - 🎓 B.Tech Graduate in Computer Science and Engineering.
-- 💼 Software Trainee at VBRS IT Solutions Pvt. Ltd.
-- ☕ Interested in Java and Backend Development.
+- ☕ Interested in Java and Backend Development and testing.
 - 🚀 Learning Spring Boot, REST APIs, and Microservices.
 - 💡 Passionate about problem-solving and building practical applications.
 - 🧩 Practicing Data Structures and Algorithms.
